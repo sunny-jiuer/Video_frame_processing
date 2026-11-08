@@ -1,0 +1,877 @@
+[2026-05-17 17:13:44] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2300, in preview_result
+    self.result_player_dialog = VideoPlayerDialog(self)
+                                ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:14:08] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2300, in preview_result
+    self.result_player_dialog = VideoPlayerDialog(self)
+                                ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:20:15] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2500, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:20:17] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2500, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:20:22] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2500, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:20:22] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2500, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:20:22] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2500, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:20:25] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2500, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:20:25] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2500, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:20:26] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2500, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:20:33] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2495, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:20:37] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2495, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:20:37] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2495, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:20:37] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2495, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:21:07] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2500, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:21:10] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2495, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:23:51] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2521, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:23:57] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2521, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:23:57] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2521, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:24:06] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2516, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:24:09] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2516, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:24:09] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2516, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:24:09] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2516, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:24:09] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2516, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:24:10] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2516, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:25:16] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2516, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:26:42] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2523, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:26:47] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2523, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:26:48] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2523, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:26:48] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2523, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:26:49] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2523, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 203, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:27:00] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2518, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:27:09] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2518, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:27:44] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2518, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:27:44] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2518, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:27:44] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2518, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:27:47] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2518, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:27:47] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2518, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:32:29] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2543, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:32:43] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2548, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 223, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:32:56] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2543, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:32:57] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2543, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:32:57] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2543, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:33:01] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2543, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:33:02] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2543, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:33:06] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2543, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:37:07] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 3053, in closeEvent
+    event.accept()
+    
+KeyboardInterrupt
+
+[2026-05-17 17:46:49] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2544, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 223, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:46:50] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2544, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 223, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:46:50] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2544, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 223, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:46:51] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2544, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 223, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:46:56] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2544, in preview_video
+    self.video_player_dialog = VideoPlayerDialog(self)
+                               ~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 223, in __init__
+    self.slider = QSlider(Qt.Horizontal)
+                  ^^^^^^^
+NameError: name 'QSlider' is not defined
+
+[2026-05-17 17:47:04] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:05] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:05] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:05] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:05] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:22] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:22] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:22] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:22] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:23] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:23] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:24] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:24] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:25] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:25] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:47:25] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:48:06] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:48:06] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:48:06] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:48:17] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:48:17] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2539, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:49:36] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 3049, in closeEvent
+KeyboardInterrupt
+
+[2026-05-17 17:49:56] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:00] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:00] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:00] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:01] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:01] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:01] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:01] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:01] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:01] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:02] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:02] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:02] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:02] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:12] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:12] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:12] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:12] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:13] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:13] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:38] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:39] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:39] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:39] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:40] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:41] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:41] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:50:41] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2540, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:54:42] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2293, in on_video_double_clicked
+    if video_path and os.path.exists(video_path):
+                      ^^
+UnboundLocalError: cannot access local variable 'os' where it is not associated with a value
+
+[2026-05-17 17:54:43] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2293, in on_video_double_clicked
+    if video_path and os.path.exists(video_path):
+                      ^^
+UnboundLocalError: cannot access local variable 'os' where it is not associated with a value
+
+[2026-05-17 17:54:44] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2293, in on_video_double_clicked
+    if video_path and os.path.exists(video_path):
+                      ^^
+UnboundLocalError: cannot access local variable 'os' where it is not associated with a value
+
+[2026-05-17 17:54:44] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2293, in on_video_double_clicked
+    if video_path and os.path.exists(video_path):
+                      ^^
+UnboundLocalError: cannot access local variable 'os' where it is not associated with a value
+
+[2026-05-17 17:54:48] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2293, in on_video_double_clicked
+    if video_path and os.path.exists(video_path):
+                      ^^
+UnboundLocalError: cannot access local variable 'os' where it is not associated with a value
+
+[2026-05-17 17:54:49] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2293, in on_video_double_clicked
+    if video_path and os.path.exists(video_path):
+                      ^^
+UnboundLocalError: cannot access local variable 'os' where it is not associated with a value
+
+[2026-05-17 17:54:49] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2293, in on_video_double_clicked
+    if video_path and os.path.exists(video_path):
+                      ^^
+UnboundLocalError: cannot access local variable 'os' where it is not associated with a value
+
+[2026-05-17 17:54:49] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2293, in on_video_double_clicked
+    if video_path and os.path.exists(video_path):
+                      ^^
+UnboundLocalError: cannot access local variable 'os' where it is not associated with a value
+
+[2026-05-17 17:54:52] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2557, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:54:59] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2557, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:54:59] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2557, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 17:55:03] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2293, in on_video_double_clicked
+    if video_path and os.path.exists(video_path):
+                      ^^
+UnboundLocalError: cannot access local variable 'os' where it is not associated with a value
+
+[2026-05-17 17:55:03] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2293, in on_video_double_clicked
+    if video_path and os.path.exists(video_path):
+                      ^^
+UnboundLocalError: cannot access local variable 'os' where it is not associated with a value
+
+[2026-05-17 18:04:59] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 3067, in closeEvent
+    QMessageBox.information(self, "完成", message)
+    
+KeyboardInterrupt
+
+[2026-05-17 18:05:54] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2567, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:05:54] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2567, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:05:54] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2567, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:05:54] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2567, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:12:41] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2586, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:12:42] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2586, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:12:43] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2586, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:12:43] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2586, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:12:43] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2586, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:12:43] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2586, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:13:11] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2586, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:17:06] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2586, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:17:16] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2586, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:17:17] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2586, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:17:26] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2586, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:17:26] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2586, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:17:26] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2586, in preview_video
+    if not os.path.exists(input_video):
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: _path_exists: path should be string, bytes, os.PathLike or integer, not NoneType
+
+[2026-05-17 18:25:54] Traceback (most recent call last):
+  File "G:\Trae CN\项目集\视频帧处理\video_frame_gui.py", line 2002, in switch_to_batch_mode
+    extra_layout = QVBoxLayout(extra_group)
+    
+KeyboardInterrupt
+

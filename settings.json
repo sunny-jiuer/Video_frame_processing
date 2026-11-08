@@ -1,0 +1,12 @@
+{
+    "output_dir": "",
+    "default_frame_count": 5,
+    "default_duration": 60,
+    "keep_audio": true,
+    "modify_md5": false,
+    "auto_open_output": false,
+    "preview_player": "default",
+    "vlc_path": "",
+    "enable_logging": true,
+    "theme": "default"
+}
